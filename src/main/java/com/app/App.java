@@ -10,5 +10,6 @@ public class App
     {
         System.out.println( "Main method" );
         System.out.println("test");
+        System.out.println("hello");
     }
 }
